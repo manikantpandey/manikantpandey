@@ -10,11 +10,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=00C292&center=true&vCenter=true&width=640&lines=Building+AI+products+at+Shankhya+Ai;PlexForge+%E2%80%94+AI+for+process+engineering;SocialPulse+%E2%80%94+AI+social+media+management;LLM+agents+%C2%B7+Computer+vision+%C2%B7+MLOps" alt="Building AI products at Shankhya Ai" />
 </p>
 
-<!-- TODO: replace the LinkedIn and email placeholders with your real ones -->
 <p align="center">
   <a href="https://www.shankhyaai.com"><img src="https://img.shields.io/badge/shankhyaai.com-007A5D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGxpbmUgeDE9IjUwIiB5MT0iMTUiIHgyPSI1MCIgeTI9Ijg1Ii8%2BPGxpbmUgeDE9IjE1IiB5MT0iNTAiIHgyPSI4NSIgeTI9IjUwIi8%2BPGxpbmUgeDE9IjI1IiB5MT0iMjUiIHgyPSI3NSIgeTI9Ijc1Ii8%2BPGxpbmUgeDE9IjI1IiB5MT0iNzUiIHgyPSI3NSIgeTI9IjI1Ii8%2BPC9nPjwvc3ZnPg%3D%3D" alt="shankhyaai.com" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-007A5D?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:you@yourdomain.com"><img src="https://img.shields.io/badge/Email%20me-007A5D?style=for-the-badge" alt="Email me" /></a>
+  <a href="mailto:manikantpandey@shankhyaai.com"><img src="https://img.shields.io/badge/Email%20me-007A5D?style=for-the-badge" alt="Email me" /></a>
 </p>
 
 ---
@@ -74,7 +72,7 @@ class ManiKantPandey:
 | Project | What it does | Stack |
 |---|---|---|
 | [**AI Drone Surveillance for Police**](https://github.com/manikantpandey/AI-Enabled-Drone-Surveillance-System-for-Police-Operations) | Aerial surveillance, crowd monitoring, intrusion detection and night vision for police operations | Python · Computer vision |
-| [**Tennis Analysis Software**](https://github.com/manikantpandey/Tennis-Analysis-Software) | Computer-vision analysis of tennis matches | Python · Computer vision |
+| [**Tennis Analysis Software**](https://github.com/manikantpandey/Tennis-Analysis-Software) | Tracks players and the ball in match video, and calculates shot speed and player speed | Python · Computer vision |
 | [**Conversational AI Chatbot**](https://github.com/manikantpandey/Chatbot-Application-using-Streamlit-and-AI) | Chatbot built on a conversational retrieval chain (RAG) | Python · Streamlit · RAG |
 | [**MLOps on Azure**](https://github.com/manikantpandey/MLOps-Basic) | End-to-end MLOps pipeline using Azure ML and Azure DevOps | Python · Azure |
 

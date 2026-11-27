@@ -1,6 +1,6 @@
-# Put this file in your profile repo at: .github/workflows/snake.yml
-# It draws the contribution "snake" animation used in README.md,
-# refreshes it once a day, and stores it on a branch called "output".
+# Lives in your profile repo at: .github/workflows/snake.yml
+# Draws the contribution "snake" in Shankhya Ai brand greens, refreshes it
+# once a day, and stores it on a branch called "output".
 name: Generate contribution snake
 
 on:
@@ -23,8 +23,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?palette=github-light&color_snake=#007A5D&color_dots=#ebedf0,#c2efdf,#6fdcb8,#00c292,#007a5d
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00C292&color_dots=#161b22,#06372b,#0a5c45,#009e77,#00c292
 
       - name: Push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
